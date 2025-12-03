@@ -3,18 +3,24 @@
 Application web moderne pour la gestion des employés avec authentification JWT, développée avec Angular 17+ et Tailwind CSS
 ## Fonctionnalités
 ✅ Authentification JWT avec login/logout
+
 ✅ CRUD complet sur les employés
+
 ✅ Protection des routes avec AuthGuard
+
 ✅ Formulaires réactifs avec validation
+
 ✅ Interface responsive avec Tailwind CSS
+
 ✅ Gestion des erreurs utilisateur
+
 ✅ Navigation intuitive
 
 ## Installation & lancement
 
 1. **Cloner le projet**
    ```
-   git clone https://github.com/salmaaz29/employee-frontend.git
+   git clone https://github.com/IkrameHouzane/employee-frontend.git
    cd employee-frontend
     ```
 2. **Lancer**
